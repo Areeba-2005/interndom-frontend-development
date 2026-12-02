@@ -1,0 +1,1001 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Areeba Arshid | Software Engineer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #101b2b;
+  --navy2: #17283b;
+  --gold: #c5a66a;
+  --ivory: #f7f5ef;
+  --white: #ffffff;
+  --muted: #9ba8b5;
+  --line: #dce0e3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--ivory);
+  color: var(--navy);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* NAVIGATION */
+
+header {
+  background: var(--navy);
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.logo {
+  font-size: 19px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: var(--gold);
+}
+
+nav {
+  display: flex;
+  gap: 27px;
+}
+
+nav a {
+  font-size: 12px;
+  color: #d6dce4;
+  transition: .3s;
+}
+
+nav a:hover {
+  color: var(--gold);
+}
+
+.menu {
+  display: none;
+  color: white;
+  background: none;
+  border: none;
+  font-size: 25px;
+}
+
+/* COMMON */
+
+section {
+  padding: 95px 9%;
+}
+
+.label {
+  font: 10px 'DM Mono', monospace;
+  color: var(--gold);
+  letter-spacing: 3px;
+  margin-bottom: 22px;
+}
+
+h1, h2 {
+  letter-spacing: -2px;
+}
+
+h2 {
+  font-size: clamp(35px, 5vw, 65px);
+}
+
+h2 em {
+  color: var(--gold);
+  font-family: 'Playfair Display', serif;
+
+}
+
+.description {
+  color: #75808b;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 14px 25px;
+  font-size: 11px;
+  font-weight: 800;
+  margin-top: 25px;
+  transition: .3s;
+}
+
+.btn:hover {
+  background: white;
+  transform: translateY(-4px);
+}
+
+/* HERO */
+
+.hero {
+  background: var(--navy);
+  color: white;
+  min-height: 610px;
+  display: grid;
+  grid-template-columns: 1.3fr .7fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.hero h1 {
+  font-size: clamp(48px, 7vw, 82px);
+  line-height: 1.1;
+}
+
+.hero h1 em {
+  font-family: 'Playfair Display', serif;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+.hero p {
+  color: #b4c0cd;
+  font-size: 14px;
+  line-height: 2;
+  max-width: 520px;
+  margin-top: 25px;
+}
+
+/* FINAL LOGO FIX */
+.hero-art {
+    width: 100% !important;
+    max-width: 420px !important;
+    height: 330px !important;
+    min-width: 0;
+    padding: 0 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    overflow: hidden !important;
+    box-sizing: border-box !important;
+}
+
+.hero-art .hero-logo {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: 100% !important;
+    max-height: 100% !important;
+    object-fit: contain !important;
+    object-position: center center !important;
+    margin: 0 !important;
+}
+
+@media (max-width: 760px) {
+    .hero-art {
+        width: 100% !important;
+        max-width: 100% !important;
+        height: 250px !important;
+        margin: 0 auto !important;
+    }
+
+    .hero-art .hero-logo {
+        width: 100% !important;
+        height: 100% !important;
+        object-fit: contain !important;
+    }
+}
+
+@media (max-width: 400px) {
+    .hero-art {
+        height: 220px !important;
+    }
+}
+@keyframes float {
+  50% { transform: translateY(-10px); }
+}
+
+/* ABOUT */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: center;
+  margin-top: 35px;
+}
+
+.about-text p {
+  font-size: 13px;
+  color: #75808b;
+  line-height: 2.1;
+  margin-bottom: 18px;
+}
+
+.about-text .highlight {
+  color: var(--navy);
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.about-card {
+  background: var(--navy);
+  color: white;
+  padding: 35px;
+  border-left: 4px solid var(--gold);
+}
+
+.about-card h3 {
+  font: 28px 'Playfair Display', serif;
+  color: var(--gold);
+  margin-bottom: 20px;
+}
+
+.about-card p {
+  color: #c4ccd4;
+  font-size: 12px;
+  line-height: 2;
+  margin-bottom: 14px;
+}
+
+/* SKILLS */
+
+#skills {
+  background: #eceae3;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 40px;
+}
+
+.skill-box {
+  background: white;
+  padding: 35px;
+}
+
+.skill-box h3 {
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+.skill {
+  margin: 22px 0;
+}
+
+.skill-info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  font-weight: 700;
+  margin-bottom: 9px;
+}
+
+.bar {
+  height: 6px;
+  background: #e7e7e3;
+  overflow: hidden;
+}
+
+.bar span {
+  height: 100%;
+  display: block;
+  width: var(--width);
+  background: var(--gold);
+}
+
+.strengths {
+  background: var(--navy);
+  color: white;
+  padding: 35px;
+}
+
+.strengths h3 {
+  font: 30px 'Playfair Display', serif;
+  margin-bottom: 25px;
+  color: var(--gold);
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.chips span {
+  border: 1px solid #647184;
+  padding: 10px 13px;
+  font-size: 10px;
+}
+
+/* PROJECTS */
+
+.projects-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.projects-heading p {
+  max-width: 330px;
+}
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  margin-top: 50px;
+}
+
+.project {
+  background: white;
+  border: 1px solid #e1e0d9;
+  transition: .35s;
+  overflow: hidden;
+}
+
+.project:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px #101b2b17;
+}
+
+.project-image {
+  height: 255px;
+  overflow: hidden;
+  background: #e5e4df;
+  position: relative;
+}
+
+.project-image img {
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  transition: .5s;
+  display: block;
+}
+
+.project:hover .project-image img {
+  transform: scale(1.045);
+}
+
+.project-number {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: var(--navy);
+  color: var(--gold);
+  padding: 9px 13px;
+  font: 10px 'DM Mono', monospace;
+}
+
+.project-content {
+  padding: 27px;
+}
+
+.project-category {
+  color: #a38b5e;
+  font: 10px 'DM Mono', monospace;
+  letter-spacing: 1.5px;
+}
+
+.project-content h3 {
+  font: 26px 'Playfair Display', serif;
+  margin: 12px 0;
+}
+
+.project-content p {
+  font-size: 12px;
+  line-height: 1.9;
+  color: #75808b;
+  min-height: 65px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+
+.tags span {
+  background: #f0eee7;
+  color: #596574;
+  padding: 7px 10px;
+  font-size: 9px;
+}
+
+.project-link {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  color: #a1844e;
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 5px;
+}
+
+/* JOURNEY */
+
+#journey {
+  background: #eceae3;
+}
+
+.timeline {
+  margin-top: 40px;
+  border-top: 1px solid #d4d3cc;
+}
+
+.timeline-item {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  padding: 28px 0;
+  border-bottom: 1px solid #d4d3cc;
+}
+
+.timeline-item small {
+  color: #a1844e;
+  font: 11px 'DM Mono', monospace;
+}
+
+.timeline-item h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.timeline-item p {
+  color: #75808b;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* CONTACT */
+
+.contact {
+  background: var(--navy);
+  color: white;
+  text-align: center;
+}
+
+.contact h2 {
+  margin: 20px 0;
+}
+
+.contact p {
+  max-width: 530px;
+  margin: auto;
+  color: #b4c0cd;
+  font-size: 13px;
+  line-height: 2;
+}
+
+.contact-details {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 35px;
+  margin-top: 55px;
+  color: #d3dce5;
+  font: 10px 'DM Mono', monospace;
+}
+
+.contact-details a:hover {
+  color: var(--gold);
+}
+
+/* FOOTER */
+
+footer {
+  background: #0a1421;
+  color: #9ba8b5;
+  padding: 25px 8%;
+  display: flex;
+  justify-content: space-between;
+  font: 10px 'DM Mono', monospace;
+  gap: 15px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 760px) {
+  header { padding: 18px 6%; }
+
+  .menu { display: block; }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 65px;
+    left: 0;
+    right: 0;
+    background: var(--navy);
+    padding: 25px;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  nav.active { display: flex; }
+
+  section { padding: 70px 7%; }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .hero-art {
+    height: 250px;
+  }
+
+  .hero-art strong { font-size: 140px; }
+
+  .about-grid,
+  .skills-grid,
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .projects-heading {
+    display: block;
+  }
+
+  .project-image {
+    height: 220px;
+  }
+
+  .timeline-item {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <a href="#home" class="logo">AREEBA ARSHID<span>.</span></a>
+
+  <button class="menu" onclick="toggleMenu()">☰</button>
+
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#journey">Journey</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+  <div>
+    <div class="label">SOFTWARE ENGINEER</div>
+
+    <h1>
+      Turning ideas<br>
+      into <em>digital</em><br>
+      experiences.
+    </h1>
+
+    <p>
+      I'm Areeba Arshid, a Software Engineer
+      passionate about web development, artificial intelligence,
+      and creating meaningful digital solutions.
+      I believe every great project begins with curiosity
+      and grows through creativity and dedication.
+    </p>
+
+    <a href="#projects" class="btn">EXPLORE MY PROJECTS ↗</a>
+  </div>
+
+  <div class="hero-art">
+    <img src="logo.png" alt="Areeba Logo" class="hero-logo">
+  </div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="about">
+
+  <div class="label">01 / ABOUT ME</div>
+
+  <div class="about-grid">
+
+    <div>
+      <h2>My journey is<br>built on <em>curiosity.</em></h2>
+    </div>
+
+    <div class="about-text">
+
+      <p class="highlight">
+        I'm a BS Software Engineering
+        student at IISAT University.
+      </p>
+
+      <p>
+        My academic journey has helped me to develop an
+        understanding of programming, software development,
+        and problem-solving. I enjoy exploring how technology
+        can turn everyday challenges into useful solutions.
+      </p>
+
+      <p>
+        Alongside technical learning, I have developed
+        experience in content writing, project coordination,
+        and digital creativity. I value teamwork, consistency,
+        and continuous improvement.
+      </p>
+
+      <div class="about-card">
+        <h3>A little about me.</h3>
+        <p>01 — Passionate about technology and innovation.</p>
+        <p>02 — Interested in AI and web development.</p>
+        <p>03 — Always open to learning and collaboration.</p>
+        <p>04 — Focused on building practical experience.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+
+<section id="skills">
+
+  <div class="label">02 / EXPERTISE & GROWTH</div>
+  <h2>What I bring to <em>the table.</em></h2>
+
+  <div class="skills-grid">
+
+    <div class="skill-box">
+      <h3>Technical Skills</h3>
+
+      <div class="skill">
+        <div class="skill-info"><span>HTML5</span><span>85%</span></div>
+        <div class="bar"><span style="--width:85%"></span></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-info"><span>CSS3</span><span>80%</span></div>
+        <div class="bar"><span style="--width:80%"></span></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-info"><span>JavaScript</span><span>65%</span></div>
+        <div class="bar"><span style="--width:65%"></span></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-info"><span>Java</span><span>55%</span></div>
+        <div class="bar"><span style="--width:60%"></span></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-info"><span>C++</span><span>50%</span></div>
+        <div class="bar"><span style="--width:55%"></span></div>
+      </div>
+
+      <div class="skill">
+        <div class="skill-info"><span>PHP / Basic Back-End</span><span>30%</span></div>
+        <div class="bar"><span style="--width:50%"></span></div>
+      </div>
+
+      <p class="description">
+        Self-assessed learning levels. Update them as your
+        skills and experience grow.
+      </p>
+    </div>
+
+    <div class="strengths">
+      <div class="label">PERSONAL STRENGTHS</div>
+      <h3>Beyond technical skills.</h3>
+
+      <div class="chips">
+        <span>Problem Solving</span>
+        <span>Teamwork</span>
+        <span>Project Management</span>
+        <span>Communication</span>
+        <span>Content Writing</span>
+        <span>Digital Content</span>
+        <span>Prompt Engineering</span>
+        <span>Time Management</span>
+        <span>Leadership</span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- PROJECTS -->
+
+<section id="projects">
+
+  <div class="label">03 / MY SELECTED WORK</div>
+
+  <div class="projects-heading">
+    <h2>Projects & <em>creations.</em></h2>
+
+    <p class="description">
+      A collection of academic projects, web experiences,
+      and practical explorations that reflect my learning.
+    </p>
+  </div>
+
+  <div class="projects-grid">
+
+    <!-- PROJECT 1 -->
+
+    <article class="project">
+
+      <div class="project-image">
+        <img src="hostel.jpg"
+             alt="Eva's Hostel website homepage">
+        <span class="project-number">PROJECT 01</span>
+      </div>
+
+      <div class="project-content">
+        <div class="project-category">WEB DEVELOPMENT</div>
+
+        <h3>Hostel Management System</h3>
+
+        <p>
+          A hostel website project designed to present
+          accommodation information through a welcoming
+          interface, with Login and Apply entry points.
+        </p>
+
+        <div class="tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>Web Interface</span>
+        </div>
+
+        <a href="mailto:areeba9aug@gmail.com?subject=Hostel%20Project"
+           class="project-link">DISCUSS PROJECT ↗</a>
+      </div>
+
+    </article>
+
+    <!-- PROJECT 2 -->
+
+    <article class="project">
+
+      <div class="project-image">
+        <img src="eventsphere.jpg"
+             alt="EventSphere technology events website">
+        <span class="project-number">PROJECT 02</span>
+      </div>
+
+      <div class="project-content">
+        <div class="project-category">EVENT MANAGEMENT PLATFORM</div>
+
+        <h3>EventSphere</h3>
+
+        <p>
+          A technology events website concept featuring
+          event discovery, schedules, gallery, registration,
+          and event hosting sections.
+        </p>
+
+        <div class="tags">
+          <span>Web Development</span>
+          <span>UI Design</span>
+          <span>Event Management</span>
+        </div>
+
+        <a href="mailto:areeba9aug@gmail.com?subject=EventSphere"
+           class="project-link">DISCUSS PROJECT ↗</a>
+      </div>
+
+    </article>
+
+    <!-- PROJECT 3 -->
+
+    <article class="project">
+
+      <div class="project-image">
+        <img src="fruit-ai.jpg"
+             alt="Fresh and rotten apple dataset for fruit freshness detection">
+        <span class="project-number">PROJECT 03</span>
+      </div>
+
+      <div class="project-content">
+        <div class="project-category">ARTIFICIAL INTELLIGENCE · CNN</div>
+
+        <h3>Fruit Freshness Detection</h3>
+
+        <p>
+          An image-classification project exploring the use
+          of deep learning to identify fresh and rotten fruit
+          from images using a CNN-based approach.
+        </p>
+
+        <div class="tags">
+          <span>Python</span>
+          <span>CNN</span>
+          <span>Deep Learning</span>
+          <span>Image Classification</span>
+        </div>
+
+        <a href="mailto:areeba9aug@gmail.com?subject=Fruit%20Freshness%20Detection"
+           class="project-link">DISCUSS PROJECT ↗</a>
+      </div>
+
+    </article>
+
+    <!-- PROJECT 4 -->
+
+    <article class="project">
+
+      <div class="project-image">
+        <img src="cosmetic.jpg"
+             alt="Areeba's Cosmetic website homepage">
+        <span class="project-number">PROJECT 04</span>
+      </div>
+
+      <div class="project-content">
+        <div class="project-category">BRANDING & WEB DESIGN</div>
+
+        <h3>Areeba's Cosmetic</h3>
+
+        <p>
+          A beauty and lifestyle website showcasing
+          cosmetics, fashion, and personal style through
+          an elegant and editorial-inspired interface.
+        </p>
+
+        <div class="tags">
+          <span>Website Design</span>
+          <span>Branding</span>
+          <span>Digital Experience</span>
+        </div>
+
+        <a href="https://areebas-cosmetic.b12sites.com/"
+           target="_blank" rel="noopener noreferrer"
+           class="project-link">VIEW LIVE WEBSITE ↗</a>
+      </div>
+
+    </article>
+
+  </div>
+</section>
+
+<!-- JOURNEY -->
+
+<section id="journey">
+
+  <div class="label">04 / EDUCATION & EXPERIENCE</div>
+  <h2>The journey <em>so far.</em></h2>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <small>2023 — 2027</small>
+      <div>
+        <h3>BS Software Engineering</h3>
+        <p>IISAT University.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <small>2021 — 2023</small>
+      <div>
+        <h3>Intermediate — ICS</h3>
+        <p>KIPS College, Rahwali Campus.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <small>2019 — 2021</small>
+      <div>
+        <h3>Matriculation</h3>
+        <p>Allied School, Ghakkhar Campus.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <small>3 MONTHS</small>
+      <div>
+        <h3>Remote Content Writing Internship</h3>
+        <p>
+          Completed a three-month remote internship,
+          gaining practical exposure to content writing
+          and digital content creation.
+        </p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <small>PROFESSIONAL EXPOSURE</small>
+      <div>
+        <h3>Project Management & Coordination</h3>
+        <p>
+          Gaining practical exposure to requirements
+          analysis, project coordination, teamwork,
+          and business development in a software environment.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+
+<section class="contact" id="contact">
+
+  <div class="label">05 / LET'S CONNECT</div>
+
+  <h2>Let's create something<br><em>meaningful.</em></h2>
+
+  <p>
+    Interested in working together, discussing technology,
+    exploring opportunities, or sharing ideas?
+    I'd love to hear from you.
+  </p>
+
+  <a href="mailto:areeba9aug@gmail.com"
+     class="btn">GET IN TOUCH ↗</a>
+
+  <div class="contact-details">
+    <a href="mailto:areeba9aug@gmail.com">
+      areeba9aug@gmail.com
+    </a>
+
+    <span>GUJRANWALA, PAKISTAN</span>
+
+    <span>SOFTWARE ENGINEER</span>
+  </div>
+
+</section>
+
+<footer>
+  <span>© 2026 AREEBA ARSHID</span>
+  <span>DESIGNED WITH PURPOSE. BUILT WITH PASSION.</span>
+  <a href="#home">BACK TO TOP ↑</a>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById("nav").classList.toggle("active");
+}
+
+document.querySelectorAll("#nav a").forEach(link => {
+  link.addEventListener("click", () => {
+    document.getElementById("nav").classList.remove("active");
+  });
+});
+</script>
+
+</body>
+</html>
